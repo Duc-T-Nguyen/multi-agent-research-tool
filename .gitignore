@@ -1,0 +1,24 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+dist/
+build/
+
+# Tooling & tests
+.pytest_cache/
+.ruff_cache/
+.mypy_cache/
+.coverage
+
+# Environment & local checkpoint databases
+.env
+data/
+*.db
+*.db-shm
+*.db-wal
+
+# OS
+.DS_Store
